@@ -199,6 +199,16 @@
         padding: 40px 0 30px;
         margin-top: 0;
     }
+    .footer-logo {
+        font-size: 40px;
+        font-weight: 900;
+        background: linear-gradient(to right, #2563EB, #06B6D4);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        margin-bottom: 20px;
+        display: inline-block;
+    }
     .footer-grid {
         display: flex;
         justify-content: space-between;
@@ -257,7 +267,7 @@
             padding-bottom: 20px;
             margin-bottom: 20px;
         }
-        .logo { text-align: center; display: block; margin-bottom: 10px !important; }
+        .footer-logo { text-align: center; display: block; margin-bottom: 15px !important; }
         .footer-separator { display: none; }
     }
 
@@ -2077,7 +2087,7 @@ Featured Courses
                 </div>
 
                 <script>
-                        //                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <![CDATA[
+                        //                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <![CDATA[
                         document.addEventListener("DOMContentLoaded", function() {
                             fetch('/feeds/posts/summary/-/article?alt=json&max-results=3')
                             .then(response => response.json())
@@ -2238,7 +2248,7 @@ Featured Courses
 <!-- Footer -->
 <footer class='site-footer'>
     <div class='container'>
-        <div class='logo' style='font-size:40px; font-weight:900; background: linear-gradient(to right, #2563EB, #06B6D4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom:10px;'>ខ&#6070;ឌ&#6072;ម&#6072;</div>
+        <div class='footer-logo'>ខ&#6070;ឌ&#6072;ម&#6072;</div>
         <div class='footer-cta'>
             <div>
                 <h3 style='font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 8px;'>Ready to Start Learning?</h3>
@@ -2342,7 +2352,7 @@ Featured Courses
 </div>
 
 <script>
-    //                                                                                                                                                    <![CDATA[
+    //                                                                                                                                                        <![CDATA[
         // Configuration
         const GAS_URL = "https://script.google.com/macros/s/AKfycbzdvYZ_Hy3G8zkQwCrpyJ9b9f_J07VP9aAVqA-LXzusZsiJHL_C9pPVOD1HrlwEVtqE/exec";
 
@@ -2449,7 +2459,7 @@ Featured Courses
     //]]>
 </script>
 <script>
-    //                                                                                                                                                    <![CDATA[
+    //                                                                                                                                                        <![CDATA[
         function copyToClipboard() {
             var tempInput = document.createElement("input");
             tempInput.value = window.location.href;
