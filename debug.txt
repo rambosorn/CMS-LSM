@@ -1,0 +1,1 @@
+﻿{"result":"error","error":"Exception: បរាជ័យ​ក្នុង​ការ​ស្នើ​សុំ​សម្រាប់ https://api.telegram.org កូដ​​ត្រឡប់​មក​វិញ​ 403​។ ការ​ឆ្លើយតប​របស់​ម៉ាស៊ីន​មេ​កាត់​ឱ្យ​ខ្លី​៖ {\"ok\":false,\"error_code\":403,\"description\":\"Forbidden: bots can't send messages to bots\"} (ប្រើ​ជម្រើស muteHttpExceptions ដើម្បី​ពិនិត្យ​មើល​ការ​ឆ្លើយ​តប​ពេញ​)"}
